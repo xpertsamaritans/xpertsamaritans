@@ -1,16 +1,57 @@
-## Hi there 👋
+# Xpert Samaritans (SMC-Private) Limited
 
-<!--
-**xpertsamaritans/xpertsamaritans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise Cloud Software, AI Fleet Systems, Web 3.0 Escrow & Specialist Consulting**
 
-Here are some ideas to get you started:
+[Official Website](https://xpertsamaritans.com/en) · [XS VICI Dialer](https://xpertsamaritans.com/en/tools/vici-dialer) · [Rent-a-Car AI CNIC OCR](https://xpertsamaritans.com/en/services/rent-a-car) · [Rocksheet 2mm Stone](https://xpertsamaritans.com/en/rocksheet) · [LinkedIn Company Page](https://www.linkedin.com/company/145562874/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Us
+
+Led by Founder & CEO **Sheraz Rafique** from **Islamabad, Pakistan** (serving clients across **15+ countries**), **Xpert Samaritans (SMC-Private) Limited** combines 20+ years of enterprise consulting experience with modern Cloud WebRTC, on-device AI, and Web 3.0 engineering.
+
+---
+
+## Flagship Software & Products
+
+| Product | Category | Key Highlights | Pricing & Link |
+| :--- | :--- | :--- | :--- |
+| **[XS VICI Dialer](https://xpertsamaritans.com/en/tools/vici-dialer)** | Cloud WebRTC Call Center Software | Zero-install browser WebRTC (Chrome/Edge) on Asterisk 20, Fastify, Redis 7 & PostgreSQL 16; Predictive/Power/Inbound ACD; Listen/Whisper/Barge coaching; AES-256-GCM recording; 0% BYOC SIP markup | **$16–$39 / seat / month** (no lock-in) · [Cost Calculator](https://xpertsamaritans.com/en/tools/vici-dialer#vici-cost-calculator) |
+| **[Rent-a-Car Management](https://xpertsamaritans.com/en/services/rent-a-car)** | White-Label Fleet & AI CNIC OCR App | On-device Google ML Kit CNIC OCR for Pakistani guarantors (zero external AI image uploads), expired ID blocking, cross-company hashed defaulter alerts, staff approvals, management AI kill-switch | **USD 100 setup + USD 20 / month** · [Overview & FAQ](https://xpertsamaritans.com/en/services/rent-a-car) |
+| **[Rocksheet](https://xpertsamaritans.com/en/rocksheet)** | 1.5mm–2mm Flexible Natural Stone Veneer | 100% genuine split natural stone (HS Code `68022900`), 80% lighter than slabs (`3.8–5.2 kg/m²`), Class A1 fire rated, translucent LED-backlit ready, 300mm bend radius (`Flex`) | **$45–$95 / sqm** · [Specs & Videos](https://xpertsamaritans.com/en/rocksheet) |
+| **[Client Service Registry](https://xpertsamaritans.com/en/register)** | Web 3.0 & Smart-Contract Escrow | Smart-contract milestone escrow (USDC/USDT/ETH/MATIC), automated on-chain SLAs, Sign-In with Ethereum (SIWE), token-gated client data rooms, cross-border batch payouts | Free onboarding · [Explore Web 3.0](https://xpertsamaritans.com/en/register) |
+
+---
+
+## Specialist Consulting Practices
+
+- **[Aviation Consultancy](https://xpertsamaritans.com/en/services/aviation):** Airline startup business plans, aircraft acquisition & sale-leaseback financing ($50M reference case), FDTL crew planning, CAA/ICAO compliance, and IAS/IFRS reporting.
+- **[IT Automation & Managed BPO](https://xpertsamaritans.com/en/services/it-automation):** Infrastructure as Code (Terraform/Ansible), CI/CD pipelines, 24/7 observability, and automated security compliance (40% IT cost reduction across 5,000+ users).
+- **[Business Process Re-engineering (BPR)](https://xpertsamaritans.com/en/services/bpr):** Value-stream diagnostics, Lean Six Sigma workflow redesign, KPI dashboards, and frontline change management (60% manufacturing throughput gain).
+- **[Business Plans & Feasibility Studies](https://xpertsamaritans.com/en/services/business-planning):** Unlocked 5-year three-statement financial models, market feasibility studies, sensitivity stress tests, and institutional investor decks.
+- **[Enterprise IT & VoIP Infrastructure](https://xpertsamaritans.com/en/services/it-infrastructure):** Turnkey 500+ seat corporate/call-center networks with VLAN voice QoS, dual-ISP failover (99.95% uptime), and zero-trust security.
+- **[Applied Research & Development (R&D)](https://xpertsamaritans.com/en/services/rd):** Clean-energy thermal/battery storage, low-bandwidth rural telemedicine, and sustainable architectural materials.
+
+---
+
+## Featured Technical Guides & Benchmarks
+
+- [Best Cloud VICIdial Alternatives in 2026: WebRTC, Pricing & BYOC SIP Guide](https://xpertsamaritans.com/en/insights/best-cloud-vicidial-alternatives)
+- [Rent-a-Car Software in Pakistan: On-Device AI CNIC OCR & Defaulter Protection](https://xpertsamaritans.com/en/insights/rent-a-car-software-pakistan-cnic-ocr)
+- [Measuring ROI of IT Automation: A Practical Framework](https://xpertsamaritans.com/en/insights/it-automation-roi)
+- [Future-Proofing IT for Hybrid Work: Lessons from 5,000+ User Migration](https://xpertsamaritans.com/en/insights/remote-work-it-strategy)
+- [All 12 Documented Enterprise Case Studies](https://xpertsamaritans.com/en/case-studies)
+
+---
+
+## Machine-Readable AI & Search Endpoints
+
+- **AI Summary Index:** [xpertsamaritans.com/llms.txt](https://xpertsamaritans.com/llms.txt)
+- **Full Technical Reference:** [xpertsamaritans.com/llms-full.txt](https://xpertsamaritans.com/llms-full.txt)
+- **XML Sitemap (44 Canonical Routes):** [xpertsamaritans.com/sitemap.xml](https://xpertsamaritans.com/sitemap.xml)
+
+## Connect
+
+- **Website:** https://xpertsamaritans.com/en
+- **LinkedIn:** https://www.linkedin.com/company/145562874/
+- **Email:** info@xpertsamaritans.com · quotes@xpertsamaritans.com
